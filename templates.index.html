@@ -1,0 +1,29 @@
+blueprint_extractor/
+├─ extractor/
+crawler.py
+initiate.py
+nextpage.tsx
+renderer.py
+scaffold.py
+templates.index.html
+import React from 'react';
+
+eeeeeexport default function Page() {
+  return (
+    <div>
+      <h1>Placeholder for {{ url }}</h1>
+      <p>Depth: {{ depth }}</p>
+    </div>
+  );
+}
+│  ├─ __init__.py
+│  ├─ crawler.py
+│  ├─ renderer.py
+│  ├─ parser.py  (optional, for future extraction)
+│  ├─ techstack.py  (optional, for future tech detection)
+│  └─ scaffold.py
+├─ templates/
+│  ├─ vanilla_index.html
+│  └─ next_page.tsx
+├─ main.py
+├─ requirements.txt
